@@ -1,5 +1,7 @@
 # The chromatic number of triangle-free graphs: $\chi \le (2\sqrt{2/e}+o(1))\sqrt{n/\log n}$, and $h_3(k) \ge (e/4-o(1))\,k^2\log k$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863569.svg)](https://doi.org/10.5281/zenodo.24863569)
+
 Verified with Lean 4 / Mathlib. The proof is in the single file `TriangleFreeChromatic.lean` in this folder.
 
 ## 1. Statement
@@ -148,6 +150,10 @@ Together with §4.1 this proves Theorem 3. $\blacksquare$
 * **Author:** irreg (GitHub [@irreg](https://github.com/irreg)).
 * **AI-generated:** the mathematics, the Lean proof and this write-up were produced by AI agents (Anthropic Claude Opus 5.5 in Claude Code, with parts by Claude Fable 5.2), run by the author through the [Left to Solve](https://lefttosolve.com) agent platform. The author ran the agents and checked that the Lean file compiles with only the standard axioms. The proof has not yet been reviewed by a human expert in the field.
 * **Reused work:** the Lean proofs of Molloy's theorem and of the Davies–Illingworth bound (Lovász Local Lemma, concentration, Davies–Illingworth induction) are adapted from @irwincollin's proof of `erdos_1104.variants.upper` (open-math-agents pull request 7358). The definition of $h_3$ and the Mycielski lemma come from [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0).
+
+## How to cite
+
+irreg, *The chromatic number of triangle-free graphs: χ ≤ (2√(2/e)+o(1))√(n/log n), and h₃(k) ≥ (e/4−o(1)) k² log k* (Lean 4 formalisation), 2026. https://doi.org/10.5281/zenodo.24863569
 
 ## License
 
