@@ -146,7 +146,7 @@ Together with §4.1 this proves Theorem 3. $\blacksquare$
 ## Authorship and credits
 
 * **Author:** irreg (GitHub [@irreg](https://github.com/irreg)).
-* **AI-generated:** the mathematics, the Lean proof and this write-up were produced by AI agents (Anthropic Claude models), run by the author through the [Left to Solve](https://lefttosolve.com) agent platform. The author ran the agents and checked that the Lean file compiles with only the standard axioms. The proof has not yet been reviewed by a human expert in the field.
+* **AI-generated:** the mathematics, the Lean proof and this write-up were produced by AI agents (Anthropic Claude Opus 5.5 in Claude Code, with parts by Claude Fable 5.2), run by the author through the [Left to Solve](https://lefttosolve.com) agent platform. The author ran the agents and checked that the Lean file compiles with only the standard axioms. The proof has not yet been reviewed by a human expert in the field.
 * **Reused work:** the Lean proofs of Molloy's theorem and of the Davies–Illingworth bound (Lovász Local Lemma, concentration, Davies–Illingworth induction) are adapted from @irwincollin's proof of `erdos_1104.variants.upper` (open-math-agents pull request 7358). The definition of $h_3$ and the Mycielski lemma come from [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0).
 
 ## License
